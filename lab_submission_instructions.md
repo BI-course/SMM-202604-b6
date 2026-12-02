@@ -10,10 +10,7 @@
 |:--------------------------------------------------------------------------------------------------------------------------------------|:------------|
 | **Student ID**                                                                                                                       |     149632        |
 | **Name**                                                                                                                              |     Mugisha Florent Guy        |
-| **What part of the lab did you personally<br/>contribute to (provide a link to the<br/>branch(es)), and what did you learn from it?** |     Branch: https://github.com/BI-course/SMM-202604-b6/tree/member1-regression-classification
-Pull Request: https://github.com/BI-course/SMM-202604-b6/pull/1
-
-I worked on the regression and classification API endpoints
+| **What part of the lab did you personally<br/>contribute to (provide a link to the<br/>branch(es)), and what did you learn from it?** |     Branch: https://github.com/BI-course/SMM-202604-b6/tree/member1-regression-classification Pull Request: https://github.com/BI-course/SMM-202604-b6/pull/1 . I worked on the regression and classification API endpoints
 (sme-revenue-regressor and sme-credit-risk-classifier). I verified both
 endpoints locally against the group's trained Lasso regressor and SVC
 classifier, and added input validation so that a malformed request
